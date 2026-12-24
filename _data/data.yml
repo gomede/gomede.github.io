@@ -384,6 +384,11 @@ publications:
 
     papers:
 
+      - title: Building and Evaluating Fault Profiles for Agent Network Troubleshooting
+        authors: Everton Gomede, et al.
+        conference: Workshop on Agents for Autonomous Network Operations at AAAI-2, 2027
+        link: "https://a2netops.github.io/"
+
       - title: Enhanced Event Detection in Distributed Acoustic Sensing Systems via Deep Feature Extraction Using DenseNet-201 and Pattern Recognition Neural Network
         authors: Everton Gomede, et al.
         conference: Intelligent Automation and Soft Computing (IASC), 2026
